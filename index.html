@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pulseboard Social</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Mini social app</p>
+        <h1>Pulseboard</h1>
+      </div>
+      <label class="viewer-switch">
+        <span>Posting as</span>
+        <select id="viewerSelect"></select>
+      </label>
+    </header>
+
+    <main class="layout">
+      <aside class="sidebar">
+        <section class="panel profile-panel" id="currentProfile"></section>
+
+        <section class="panel">
+          <div class="panel-heading">
+            <h2>People</h2>
+          </div>
+          <div id="peopleList" class="people-list"></div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-heading">
+            <h2>Create profile</h2>
+          </div>
+          <form id="profileForm" class="stack">
+            <input id="profileName" type="text" placeholder="Full name" maxlength="40" required />
+            <input id="profileHandle" type="text" placeholder="handle" maxlength="20" required />
+            <textarea id="profileBio" placeholder="Short bio" maxlength="140"></textarea>
+            <button type="submit">Create user</button>
+          </form>
+        </section>
+      </aside>
+
+      <section class="feed-column">
+        <form id="postForm" class="composer">
+          <textarea id="postContent" placeholder="Share an update..." maxlength="280" required></textarea>
+          <div class="composer-actions">
+            <span id="postCounter">0 / 280</span>
+            <button type="submit">Post</button>
+          </div>
+        </form>
+
+        <section class="feed-header">
+          <h2>Feed</h2>
+          <button id="showAllPosts" type="button">Show all posts</button>
+        </section>
+        <div id="feed" class="feed"></div>
+      </section>
+    </main>
+
+    <template id="postTemplate">
+      <article class="post-card">
+        <header class="post-header">
+          <button class="avatar user-link" type="button"></button>
+          <div>
+            <button class="name-link user-link" type="button"></button>
+            <p class="post-meta"></p>
+          </div>
+        </header>
+        <p class="post-content"></p>
+        <div class="post-actions">
+          <button class="like-button" type="button"></button>
+          <span class="comment-count"></span>
+        </div>
+        <div class="comments"></div>
+        <form class="comment-form">
+          <input type="text" placeholder="Write a comment" maxlength="160" required />
+          <button type="submit">Comment</button>
+        </form>
+      </article>
+    </template>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

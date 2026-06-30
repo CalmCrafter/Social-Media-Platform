@@ -1,0 +1,81 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Maya Chen",
+      "handle": "maya",
+      "bio": "Frontend intern building tiny products and documenting the process.",
+      "avatar": "MC"
+    },
+    {
+      "id": 2,
+      "name": "Arjun Rao",
+      "handle": "arjun",
+      "bio": "Express.js, databases, and clean API contracts.",
+      "avatar": "AR"
+    },
+    {
+      "id": 3,
+      "name": "Sofia Lee",
+      "handle": "sofia",
+      "bio": "Design systems, coffee notes, and weekend prototypes.",
+      "avatar": "SL"
+    }
+  ],
+  "posts": [
+    {
+      "id": 1,
+      "userId": 1,
+      "content": "Finished the first version of my social media UI today. The hardest part was keeping the feed simple.",
+      "createdAt": "2026-06-27T07:34:37.393Z"
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "content": "A small JSON database can still model users, posts, comments, follows, and likes clearly when the app scope is tiny.",
+      "createdAt": "2026-06-27T05:49:37.395Z"
+    }
+  ],
+  "comments": [
+    {
+      "id": 1,
+      "postId": 1,
+      "userId": 3,
+      "content": "The compose panel feels focused. Nice progress.",
+      "createdAt": "2026-06-27T07:47:37.395Z"
+    }
+  ],
+  "likes": [
+    {
+      "userId": 2,
+      "postId": 1
+    },
+    {
+      "userId": 3,
+      "postId": 1
+    },
+    {
+      "userId": 1,
+      "postId": 2
+    }
+  ],
+  "follows": [
+    {
+      "followerId": 1,
+      "followingId": 2
+    },
+    {
+      "followerId": 1,
+      "followingId": 3
+    },
+    {
+      "followerId": 2,
+      "followingId": 1
+    }
+  ],
+  "counters": {
+    "users": 4,
+    "posts": 3,
+    "comments": 2
+  }
+}
